@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary/generated files
+sample.txt
+python_output.txt
+temp_permission_test/
+
+# Compiled C binaries
+programs/cpu_workload
+programs/file_operations
+programs/process_anomaly
+
+# Raw trace logs
+data/normal/*.log
+data/anomalous/*.log
+
+# Generated datasets and evaluation output
+data/processed/*.csv
+
+# System/editor files
+.vscode/
+.idea/
+.DS_Store
